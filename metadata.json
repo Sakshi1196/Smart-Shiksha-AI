@@ -1,0 +1,6 @@
+{
+  "name": "SmartStudy AI",
+  "description": "Memory-first, level-adaptive AI study studio for Indian students preparing for school, JEE, NEET, GATE, and UPSC.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
